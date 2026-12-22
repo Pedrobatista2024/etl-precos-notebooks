@@ -27,9 +27,9 @@ Coletar anúncios de notebooks, organizar os dados coletados e analisá-los para
 - `análises/`: materiais de tratamento e análise dos dados.
 - `scrapy.cfg`: configuração do projeto Scrapy.
 
-## Projeto em equipe
+## Minha contribuição
 
-Este repositório foi desenvolvido em equipe. A contribuição individual de cada participante não está detalhada neste README.
+Projeto desenvolvido em equipe e um dos meus primeiros projetos de dados. Participei de ponta a ponta: elaboração do web scraping para extrair dados de notebooks do Mercado Livre, tratamento dos dados, armazenamento em MySQL e análise em Python e Power BI.
 
 ## Limitações
 
